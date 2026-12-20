@@ -37,3 +37,5 @@ build/
 
 ### Local development configuration ###
 application-development.yml
+
+config/debezium-connector.json
